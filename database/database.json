@@ -1,0 +1,262 @@
+{
+  "users": {
+    "u_guest": {
+      "userId": "u_guest",
+      "name": "Guest Student",
+      "email": "student@university.edu",
+      "password": "password123",
+      "role": "job_seeker",
+      "skills": ["Python", "SQL", "Data Analysis", "Machine Learning"],
+      "preferences": {
+        "location": "Remote",
+        "type": "Full-time",
+        "expectedSalary": "Open",
+        "experience": 1,
+        "desiredRoles": ["Data Analyst", "Machine Learning Engineer", "Software Engineer"]
+      },
+      "bio": "Student exploring tech and engineering opportunities.",
+      "createdAt": 1730000000000
+    },
+    "u_1001": {
+      "userId": "u_1001",
+      "name": "Jia",
+      "admNo": "CSAIMLLT2406",
+      "email": "jia@glbajaj.ac.in",
+      "password": "password123",
+      "role": "job_seeker",
+      "skills": ["Python", "Machine Learning", "TensorFlow", "SQL", "Deep Learning", "Data Analysis"],
+      "preferences": {
+        "location": "Delhi NCR",
+        "type": "Full-time",
+        "expectedSalary": "15-20 LPA",
+        "experience": 1,
+        "desiredRoles": ["AI / Machine Learning Engineer", "Data Scientist", "Computer Engineer"]
+      },
+      "bio": "B.Tech Computer Science (AIML) student at G.L. Bajaj Institute of Technology & Management.",
+      "createdAt": 1730000000000
+    },
+    "u_1002": {
+      "userId": "u_1002",
+      "name": "Aastha",
+      "admNo": "2301920310003",
+      "email": "aastha@glbajaj.ac.in",
+      "password": "password123",
+      "role": "job_seeker",
+      "skills": ["Java", "Kotlin", "Android", "Firebase", "SQL", "SQLite"],
+      "preferences": {
+        "location": "Delhi NCR",
+        "type": "Full-time",
+        "expectedSalary": "12-16 LPA",
+        "experience": 1,
+        "desiredRoles": ["Android Application Developer", "Software Engineer"]
+      },
+      "bio": "Android developer specializing in Kotlin, Java, and Firebase.",
+      "createdAt": 1730000100000
+    },
+    "u_1003": {
+      "userId": "u_1003",
+      "name": "Aniket Kaushal",
+      "admNo": "CSAIMLLT2407",
+      "email": "aniket@glbajaj.ac.in",
+      "password": "password123",
+      "role": "job_seeker",
+      "skills": ["JavaScript", "React", "Node.js", "REST APIs", "SQL", "HTML", "CSS"],
+      "preferences": {
+        "location": "Delhi NCR",
+        "type": "Full-time",
+        "expectedSalary": "10-14 LPA",
+        "experience": 1,
+        "desiredRoles": ["Web Developer", "Full Stack Developer"]
+      },
+      "bio": "Full stack web developer passionate about responsive UI and cloud services.",
+      "createdAt": 1730000200000
+    }
+  },
+  "jobs": {
+    "j_2001": {
+      "jobId": "j_2001",
+      "title": "Computer Engineer",
+      "company": "Virtusa",
+      "location": "Colombo",
+      "salary": "90,000LKR/Month",
+      "type": "Full-time",
+      "industry": "Software Engineering",
+      "eligibility": "B.Tech in Computer Science or related degree.",
+      "skills": ["Java", "Android", "SQL", "Software Engineering", "Kotlin"],
+      "experience": "0-2 years",
+      "description": "Virtusa is looking for passionate Computer Engineers to join our global engineering team.",
+      "deadline": "2026-12-31",
+      "status": "approved",
+      "postedBy": "u_2001",
+      "createdAt": 1730000000000
+    },
+    "j_2002": {
+      "jobId": "j_2002",
+      "title": "Web developer",
+      "company": "IFS",
+      "location": "Colombo",
+      "salary": "1,000,000LKR/Month",
+      "type": "Full-time",
+      "industry": "Web Development",
+      "eligibility": "B.Tech in CS/IT. Proficiency in JavaScript and modern web frameworks.",
+      "skills": ["JavaScript", "React", "HTML", "CSS", "REST APIs", "Node.js"],
+      "experience": "1-3 years",
+      "description": "IFS is seeking an accomplished Web Developer to build scalable enterprise web applications.",
+      "deadline": "2026-11-30",
+      "status": "approved",
+      "postedBy": "u_2002",
+      "createdAt": 1730000100000
+    },
+    "j_2003": {
+      "jobId": "j_2003",
+      "title": "AI / Machine Learning Engineer",
+      "company": "Google",
+      "location": "Delhi NCR",
+      "salary": "₹18,00,000/Year",
+      "type": "Full-time",
+      "industry": "Artificial Intelligence",
+      "eligibility": "B.Tech / M.Tech in CSE / AIML. Experience with TensorFlow, PyTorch, and Deep Learning.",
+      "skills": ["Python", "Machine Learning", "TensorFlow", "Deep Learning", "SQL", "Data Analysis"],
+      "experience": "0-2 years",
+      "description": "Develop, fine-tune, and deploy next-generation intelligent recommendation systems at scale.",
+      "deadline": "2026-12-15",
+      "status": "approved",
+      "postedBy": "admin",
+      "createdAt": 1730000200000
+    },
+    "j_2004": {
+      "jobId": "j_2004",
+      "title": "Android Application Developer",
+      "company": "Microsoft",
+      "location": "Delhi NCR",
+      "salary": "₹16,50,000/Year",
+      "type": "Full-time",
+      "industry": "Mobile Development",
+      "eligibility": "Knowledge of Kotlin, Android Jetpack, Firebase, and MVVM architecture.",
+      "skills": ["Android", "Kotlin", "Java", "Firebase", "SQLite", "REST APIs"],
+      "experience": "1-3 years",
+      "description": "Design and build advanced applications for the Android platform.",
+      "deadline": "2026-12-20",
+      "status": "approved",
+      "postedBy": "admin",
+      "createdAt": 1730000300000
+    },
+    "j_2005": {
+      "jobId": "j_2005",
+      "title": "Cloud DevOps & SRE Engineer",
+      "company": "Amazon AWS",
+      "location": "Remote",
+      "salary": "$110,000/Year",
+      "type": "Remote",
+      "industry": "Cloud Computing",
+      "eligibility": "Hands-on experience with AWS, Docker, Kubernetes, and Linux server management.",
+      "skills": ["AWS", "Docker", "Kubernetes", "Linux", "CI/CD", "Terraform", "Git"],
+      "experience": "2-4 years",
+      "description": "Architect scalable, reliable, and secure cloud infrastructures utilizing AWS container tools.",
+      "deadline": "2026-12-25",
+      "status": "approved",
+      "postedBy": "admin",
+      "createdAt": 1730000400000
+    },
+    "j_2006": {
+      "jobId": "j_2006",
+      "title": "Data Analyst",
+      "company": "Zomato",
+      "location": "Delhi NCR",
+      "salary": "₹9,50,000/Year",
+      "type": "Full-time",
+      "industry": "Data Science",
+      "eligibility": "Strong SQL querying, Python for data manipulation, and Tableau.",
+      "skills": ["Python", "SQL", "Data Analysis", "Tableau", "Statistics"],
+      "experience": "0-2 years",
+      "description": "Analyze consumer behavior patterns and build executive reporting dashboards.",
+      "deadline": "2026-11-28",
+      "status": "approved",
+      "postedBy": "admin",
+      "createdAt": 1730000500000
+    },
+    "j_2007": {
+      "jobId": "j_2007",
+      "title": "Backend Software Engineer",
+      "company": "TCS",
+      "location": "Greater Noida",
+      "salary": "₹8,00,000/Year",
+      "type": "Full-time",
+      "industry": "Software Engineering",
+      "eligibility": "Proficiency in Java, Spring Boot, Microservices, and Relational Database Systems.",
+      "skills": ["Java", "Spring Boot", "SQL", "REST APIs", "Microservices"],
+      "experience": "0-2 years",
+      "description": "Develop and maintain mission-critical backend microservices.",
+      "deadline": "2026-12-30",
+      "status": "approved",
+      "postedBy": "admin",
+      "createdAt": 1730000600000
+    },
+    "j_2008": {
+      "jobId": "j_2008",
+      "title": "Junior Frontend Developer",
+      "company": "Infosys",
+      "location": "Delhi NCR",
+      "salary": "₹6,50,000/Year",
+      "type": "Full-time",
+      "industry": "Web Development",
+      "eligibility": "Good understanding of HTML5, CSS3, JavaScript, and React.",
+      "skills": ["JavaScript", "React", "HTML", "CSS", "Git"],
+      "experience": "0-1 years",
+      "description": "Build user-facing features for international enterprise portals.",
+      "deadline": "2026-11-20",
+      "status": "approved",
+      "postedBy": "admin",
+      "createdAt": 1730000700000
+    }
+  },
+  "applications": {
+    "a_4001": {
+      "applicationId": "a_4001",
+      "userId": "u_1001",
+      "jobId": "j_2003",
+      "status": "Under Review",
+      "appliedOn": 1730000500000,
+      "note": "Applying with strong interest in TensorFlow recommendation models."
+    }
+  },
+  "notifications": {
+    "n_5001": {
+      "notificationId": "n_5001",
+      "userId": "u_1001",
+      "message": "New position at Google matches 94% of your skills!",
+      "status": "unread",
+      "timestamp": 1730001000000,
+      "jobId": "j_2003"
+    },
+    "n_5002": {
+      "notificationId": "n_5002",
+      "userId": "u_1001",
+      "message": "Your application for Google is now Under Review.",
+      "status": "read",
+      "timestamp": 1730001100000,
+      "jobId": "j_2003"
+    },
+    "n_5003": {
+      "notificationId": "n_5003",
+      "userId": "u_1002",
+      "message": "Application shortlisted at Virtusa.",
+      "status": "unread",
+      "timestamp": 1730001200000,
+      "jobId": "j_2001"
+    },
+    "n_5004": {
+      "notificationId": "n_5004",
+      "userId": "u_1003",
+      "message": "Application received at IFS.",
+      "status": "read",
+      "timestamp": 1730001300000,
+      "jobId": "j_2002"
+    }
+  },
+  "bookmarks": {
+    "u_1001": ["j_2006"],
+    "u_1002": ["j_2004"],
+    "u_1003": ["j_2008"]
+  }
+}

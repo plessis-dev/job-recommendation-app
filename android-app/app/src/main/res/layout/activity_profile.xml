@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F5F9"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Profile Management"
+            android:textColor="#0F172A"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Full Name *"
+            android:textColor="#334155" />
+        <EditText
+            android:id="@+id/etProfileName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="#FFFFFF"
+            android:hint="e.g. Jia / Aastha / Aniket Kaushal"
+            android:paddingHorizontal="12dp"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Skills (comma-separated) *"
+            android:textColor="#334155" />
+        <EditText
+            android:id="@+id/etProfileSkills"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="#FFFFFF"
+            android:hint="Python, Machine Learning, TensorFlow, SQL"
+            android:paddingHorizontal="12dp"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Experience (Years)"
+            android:textColor="#334155" />
+        <EditText
+            android:id="@+id/etProfileExperience"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="#FFFFFF"
+            android:hint="e.g. 1"
+            android:inputType="number"
+            android:paddingHorizontal="12dp"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Desired Roles (comma-separated)"
+            android:textColor="#334155" />
+        <EditText
+            android:id="@+id/etProfileDesiredRoles"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="#FFFFFF"
+            android:hint="AI Engineer, Data Scientist, Computer Engineer"
+            android:paddingHorizontal="12dp"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Preferred Location"
+            android:textColor="#334155" />
+        <EditText
+            android:id="@+id/etProfileLocation"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="#FFFFFF"
+            android:hint="Delhi NCR / Colombo / Remote"
+            android:paddingHorizontal="12dp"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Salary Expectation"
+            android:textColor="#334155" />
+        <EditText
+            android:id="@+id/etProfileSalary"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="#FFFFFF"
+            android:hint="e.g. 15-20 LPA or 90,000LKR/Month"
+            android:paddingHorizontal="12dp"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnSaveProfile"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:backgroundTint="#2563EB"
+            android:text="Save &amp; Refresh Recommendations"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8FAFC"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tvHomeWelcome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Job Recommendation App\nG.L. Bajaj Institute of Technology &amp; Management"
+        android:textColor="#0F172A"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnNavJobs"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Explore Software Engineering Jobs"
+        android:backgroundTint="#3B82F6"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnNavProfile"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Manage Skills &amp; Profile"
+        android:backgroundTint="#0284C7"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnNavChatbot"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Open AI Career Chatbot"
+        android:backgroundTint="#8B5CF6"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Logout"
+        android:backgroundTint="#EF4444"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="32dp" />
+
+</LinearLayout>

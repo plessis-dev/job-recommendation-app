@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Job Recommendation App</string>
+    <string name="title_login">Login</string>
+    <string name="email_hint">Enter your Email</string>
+    <string name="password_hint">Enter your Password</string>
+    <string name="forgot_password">Forgot your password?</string>
+    <string name="btn_login">LOGIN</string>
+    <string name="no_account">Don\'t have an account? Sign Up</string>
+    <string name="title_software_jobs">Software Engineering Jobs</string>
+    <string name="btn_apply">APPLY</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette derived from Fig 5.1 & Fig 5.2 in Project Report -->
+    <color name="primary">#3B82F6</color>
+    <color name="primary_dark">#1D4ED8</color>
+    <color name="color_accent">#EE4D80</color> <!-- Pink Apply Button in Fig 5.2 -->
+    <color name="btn_apply_pink">#E84887</color>
+    <color name="btn_login_purple">#B845ED</color>
+    
+    <!-- Backgrounds -->
+    <color name="bg_sky_top">#8BC6EC</color>
+    <color name="bg_sky_bottom">#9599E2</color>
+    <color name="bg_cyan_soft">#74B9FF</color>
+    <color name="card_blue_dark">#2B88D9</color>
+    <color name="card_blue_light">#4FA3F7</color>
+    
+    <!-- Text & Controls -->
+    <color name="white">#FFFFFF</color>
+    <color name="text_dark">#1E293B</color>
+    <color name="text_muted">#64748B</color>
+    <color name="input_bg_translucent">#40FFFFFF</color>
+    <color name="social_google">#EA4335</color>
+    <color name="social_linkedin">#0077B5</color>
+</resources>

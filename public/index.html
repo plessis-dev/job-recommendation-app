@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Job Recommendation Platform | Universal Resume Matcher</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Modern Universal Header -->
+  <header class="top-nav" style="height: 64px; padding: 0 24px;">
+    <div class="brand-info">
+      <span class="brand-badge" style="background: #2563eb; font-size: 12px; padding: 5px 10px; border-radius: 8px;">AI POWERED</span>
+      <div>
+        <div class="brand-title" style="font-size: 18px; font-weight: 800; letter-spacing: -0.3px;">JobMatch AI</div>
+        <div class="brand-subtitle" style="font-size: 11px; color: #94a3b8;">Universal Resume Parsing & Intelligent Job Recommendation Platform</div>
+      </div>
+    </div>
+
+    <!-- Desktop Navigation Tabs -->
+    <nav style="display: flex; gap: 8px; align-items: center;">
+      <button class="nav-item active" data-screen="home" onclick="switchScreen('home')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;">
+          <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+          <line x1="8" y1="21" x2="16" y2="21"/>
+          <line x1="12" y1="17" x2="12" y2="21"/>
+        </svg>
+        <span>💻 Upload from Laptop</span>
+      </button>
+
+      <button class="nav-item" data-screen="job_listing" onclick="switchScreen('job_listing')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;">
+          <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+          <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+        </svg>
+        <span>💼 Browse All Jobs</span>
+      </button>
+
+      <button class="nav-item" data-screen="applications" onclick="switchScreen('applications')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;">
+          <polyline points="9 11 12 14 22 4"/>
+          <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+        </svg>
+        <span>📋 My Applications</span>
+      </button>
+
+      <button class="nav-item" data-screen="chatbot" onclick="switchScreen('chatbot')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        </svg>
+        <span>🤖 CareerBot</span>
+      </button>
+
+      <button class="nav-item" data-screen="employer" onclick="switchScreen('employer')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;">
+          <path d="M3 3h18v18H3z"/>
+          <path d="M9 9h6v6H9z"/>
+        </svg>
+        <span>🏢 Post a Job</span>
+      </button>
+    </nav>
+
+    <!-- Layout Switcher & ZIP Download -->
+    <div class="view-controls" style="display: flex; gap: 8px; align-items: center;">
+      <a href="/job-recommendation-app.zip" download="job-recommendation-app.zip" style="text-decoration: none; background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; padding: 6px 14px; border-radius: 8px; font-size: 13px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(16, 185, 129, 0.35);">
+        <span>📦 Download .ZIP</span>
+      </a>
+      <button id="btnViewWeb" class="view-btn active" onclick="toggleViewMode('web')">
+        <span>💻 Full-Width</span>
+      </button>
+      <button id="btnViewMobile" class="view-btn" onclick="toggleViewMode('mobile')">
+        <span>📱 Mobile Mockup</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Interactive App Viewport -->
+  <main class="app-viewport web-mode" id="appViewport">
+    <div class="device-frame" id="deviceFrame">
+      
+      <!-- Android Hardware Status Bar (Hidden in Web Mode) -->
+      <div class="status-bar">
+        <span>9:41</span>
+        <div class="device-notch"></div>
+        <span>5G  100%</span>
+      </div>
+
+      <!-- Main Dynamic Content Container -->
+      <div class="screen-container" id="screen-content">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Script Modules -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

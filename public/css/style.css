@@ -1,0 +1,991 @@
+:root {
+  --primary-color: #2563eb;
+  --primary-dark: #1d4ed8;
+  --accent-pink: #f06292;
+  --accent-pink-hover: #e91e63;
+  --btn-purple: #b845ed;
+  --btn-purple-hover: #9c27b0;
+  --sky-gradient-start: #6aa5e8;
+  --sky-gradient-mid: #78b5f5;
+  --sky-gradient-end: #89c4fa;
+  --card-bg-blue: #2196f3;
+  --card-bg-gradient: linear-gradient(135deg, #2196f3 0%, #1976d2 100%);
+  --bg-slate: #f8fafc;
+  --card-white: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --border-color: #e2e8f0;
+  --success: #10b981;
+  --warning: #f59e0b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: var(--text-main);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header Top Bar */
+.top-nav {
+  background: #1e293b;
+  color: #fff;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #334155;
+  z-index: 100;
+}
+
+.brand-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-badge {
+  background: #3b82f6;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.brand-title {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.brand-subtitle {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* Header Navigation Tabs */
+.top-nav nav .nav-item {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  color: #94a3b8;
+  border: 1px solid transparent;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.top-nav nav .nav-item:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.top-nav nav .nav-item.active {
+  color: #ffffff;
+  background: #3b82f6;
+  font-weight: 700;
+}
+
+.view-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.view-btn {
+  background: #334155;
+  border: 1px solid #475569;
+  color: #f1f5f9;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s;
+}
+
+.view-btn.active {
+  background: #3b82f6;
+  border-color: #3b82f6;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Main Container Area */
+.app-viewport {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 16px;
+  background: #0b1120;
+}
+
+/* Mode 1: Mobile Android Device Mockup Frame */
+.device-frame {
+  width: 412px;
+  height: 840px;
+  background: #fff;
+  border-radius: 44px;
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7), 0 0 0 12px #2d3748;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+/* Mode 2: Responsive Full-Width Web App View */
+.app-viewport.web-mode {
+  padding: 0;
+  background: #f8fafc;
+  align-items: stretch;
+}
+
+.app-viewport.web-mode .device-frame {
+  width: 100%;
+  max-width: 100%;
+  height: calc(100vh - 61px);
+  border-radius: 0;
+  box-shadow: none;
+  border: none;
+  background: #f8fafc;
+}
+
+.app-viewport.web-mode .status-bar {
+  display: none !important;
+}
+
+/* In Web Mode: Bottom nav transforms into a clean Desktop Header Tab Bar */
+.app-viewport.web-mode .bottom-nav {
+  order: -1;
+  height: 52px;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border-color);
+  border-top: none;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.app-viewport.web-mode .nav-item {
+  flex-direction: row;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.app-viewport.web-mode .nav-item.active {
+  background: #eff6ff;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.app-viewport.web-mode .nav-item svg {
+  width: 18px;
+  height: 18px;
+  margin-bottom: 0;
+}
+
+.app-viewport.web-mode .screen-container {
+  padding: 16px 24px;
+}
+
+.app-viewport.web-mode .screen-home {
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 20px 0;
+}
+
+.app-viewport.web-mode .screen-home .rec-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 16px;
+}
+
+.app-viewport.web-mode .screen-job-listing {
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 10px 25px -5px rgba(41, 182, 246, 0.3);
+}
+
+.app-viewport.web-mode .screen-job-listing .job-cards-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 16px;
+  padding: 16px 0;
+}
+
+.app-viewport.web-mode .screen-profile,
+.app-viewport.web-mode .screen-applications,
+.app-viewport.web-mode .screen-notifications,
+.app-viewport.web-mode .screen-admin,
+.app-viewport.web-mode .screen-employer {
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 24px 0;
+}
+
+.app-viewport.web-mode .screen-login {
+  max-width: 520px;
+  margin: 40px auto;
+  border-radius: 24px;
+  box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.15);
+}
+
+/* Student Resume Hero on Home Page */
+.student-resume-hero {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 24px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+}
+
+.resume-drop-zone {
+  border: 2px dashed #93c5fd;
+  background: #f0f7ff;
+  border-radius: 14px;
+  padding: 24px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.resume-drop-zone:hover {
+  background: #e0f2fe;
+  border-color: #3b82f6;
+  transform: translateY(-1px);
+}
+
+.quick-preset-btn {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.quick-preset-btn:hover {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3);
+}
+
+/* Android Hardware / Notch Header */
+.status-bar {
+  background: transparent;
+  color: #0f172a;
+  height: 32px;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 600;
+  z-index: 10;
+}
+
+.device-notch {
+  width: 120px;
+  height: 18px;
+  background: #1e293b;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  margin: 0 auto;
+}
+
+/* App Screens Container */
+.screen-container {
+  flex: 1;
+  overflow-y: auto;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Bottom Navigation Bar (Android style) */
+.bottom-nav {
+  height: 64px;
+  background: #ffffff;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 20;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 11px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 6px;
+  position: relative;
+  transition: color 0.2s;
+}
+
+.nav-item.active {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+.nav-item svg {
+  width: 22px;
+  height: 22px;
+  margin-bottom: 2px;
+}
+
+.notif-badge {
+  position: absolute;
+  top: 2px;
+  right: 12px;
+  background: #ef4444;
+  color: #fff;
+  font-size: 10px;
+  padding: 1px 5px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+/* ========================================================= */
+/* SCREEN 1: LOGIN (Figure 5.1 in Project Report)             */
+/* ========================================================= */
+.screen-login {
+  min-height: 100%;
+  background: linear-gradient(180deg, var(--sky-gradient-start) 0%, var(--sky-gradient-mid) 50%, var(--sky-gradient-end) 100%);
+  padding: 36px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.login-header {
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 24px;
+}
+
+.login-header h1 {
+  font-size: 38px;
+  font-weight: 800;
+  color: #1e293b;
+  letter-spacing: -0.5px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.form-input {
+  width: 100%;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  padding: 0 16px;
+  font-size: 14px;
+  color: #0f172a;
+  outline: none;
+  backdrop-filter: blur(4px);
+  transition: all 0.2s;
+}
+
+.form-input:focus {
+  background: #ffffff;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+.forgot-link {
+  display: block;
+  text-align: right;
+  font-size: 13px;
+  color: #1e293b;
+  text-decoration: none;
+  font-weight: 500;
+  margin-top: 4px;
+  cursor: pointer;
+}
+
+.btn-login-main {
+  width: 160px;
+  height: 46px;
+  background: var(--btn-purple);
+  color: #ffffff;
+  border: none;
+  border-radius: 24px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  display: block;
+  margin: 24px auto 16px auto;
+  box-shadow: 0 4px 12px rgba(184, 69, 237, 0.4);
+  transition: transform 0.15s, background 0.2s;
+}
+
+.btn-login-main:hover {
+  background: var(--btn-purple-hover);
+  transform: translateY(-1px);
+}
+
+.social-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.social-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.social-google { background: #ea4335; }
+.social-linkedin { background: #0077b5; border-radius: 6px; }
+
+.signup-switch {
+  text-align: center;
+  font-size: 13px;
+  color: #1e293b;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.quick-demo-accounts {
+  background: rgba(255, 255, 255, 0.7);
+  padding: 12px;
+  border-radius: 12px;
+  margin-top: 20px;
+  font-size: 12px;
+}
+
+.quick-demo-title {
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #1e293b;
+  text-align: center;
+}
+
+.demo-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+
+.demo-chip {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #334155;
+  transition: all 0.2s;
+}
+
+.demo-chip:hover {
+  background: #3b82f6;
+  color: #fff;
+  border-color: #3b82f6;
+}
+
+/* ========================================================= */
+/* SCREEN 2: JOB LISTING (Figure 5.2 in Project Report)       */
+/* ========================================================= */
+.screen-job-listing {
+  background: #29b6f6;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 16px;
+}
+
+.listing-header-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 800;
+  color: #0f172a;
+  padding: 20px 16px 12px 16px;
+  letter-spacing: -0.3px;
+}
+
+.listing-filters-bar {
+  padding: 0 16px 10px 16px;
+  display: flex;
+  gap: 8px;
+}
+
+.search-field {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.85);
+  border: none;
+  border-radius: 8px;
+  height: 40px;
+  padding: 0 12px;
+  font-size: 13px;
+  outline: none;
+}
+
+.filter-select {
+  background: rgba(255, 255, 255, 0.85);
+  border: none;
+  border-radius: 8px;
+  height: 40px;
+  padding: 0 8px;
+  font-size: 13px;
+  outline: none;
+}
+
+/* Fig 5.2 Blue Job Card */
+.job-cards-list {
+  padding: 4px 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.job-card-blue {
+  background: #2196f3;
+  border-radius: 16px;
+  padding: 16px;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.35);
+  transition: transform 0.2s;
+}
+
+.job-card-blue:hover {
+  transform: translateY(-2px);
+}
+
+.job-card-info {
+  flex: 1;
+}
+
+.job-card-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 3px;
+}
+
+.job-card-company {
+  font-size: 14px;
+  color: #e0f2fe;
+  margin-bottom: 2px;
+}
+
+.job-card-location {
+  font-size: 13px;
+  color: #e0f2fe;
+  margin-bottom: 2px;
+}
+
+.job-card-salary {
+  font-size: 13px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 2px;
+}
+
+.job-card-type {
+  font-size: 12px;
+  color: #e0f2fe;
+}
+
+/* Pink Apply Button from Figure 5.2 */
+.btn-apply-pink {
+  background: var(--accent-pink);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(240, 98, 146, 0.4);
+  transition: all 0.2s;
+}
+
+.btn-apply-pink:hover {
+  background: var(--accent-pink-hover);
+  transform: scale(1.04);
+}
+
+.btn-apply-pink.applied {
+  background: #10b981;
+  cursor: default;
+}
+
+/* Pagination bar from Figure 5.2 */
+.pagination-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 0;
+}
+
+.page-pill {
+  width: 44px;
+  height: 38px;
+  background: var(--accent-pink);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(240, 98, 146, 0.35);
+  transition: transform 0.15s;
+}
+
+.page-pill.active {
+  background: #d81b60;
+  outline: 2px solid #fff;
+}
+
+.page-pill:hover {
+  transform: scale(1.05);
+}
+
+/* ========================================================= */
+/* SCREEN: HOME & AI RECOMMENDATIONS                         */
+/* ========================================================= */
+.screen-home {
+  background: #f8fafc;
+  min-height: 100%;
+  padding: 16px;
+}
+
+.home-user-banner {
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  color: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.user-badge {
+  font-size: 11px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 3px 8px;
+  border-radius: 12px;
+  display: inline-block;
+  margin-bottom: 4px;
+}
+
+.ai-engine-pill {
+  background: #ec4899;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.section-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* AI Recommendation Cards */
+.rec-card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  position: relative;
+  transition: all 0.2s;
+}
+
+.rec-card:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.rec-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.match-score-badge {
+  background: #dcfce7;
+  color: #15803d;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.skill-tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0;
+}
+
+.skill-tag {
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.skill-tag.matched {
+  background: #dbeafe;
+  color: #1e40af;
+  border: 1px solid #93c5fd;
+  font-weight: 600;
+}
+
+.rec-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #f1f5f9;
+}
+
+/* ========================================================= */
+/* OTHER SCREENS: Profile, Applications, Chatbot, Modals     */
+/* ========================================================= */
+.screen-profile, .screen-applications, .screen-notifications, .screen-admin, .screen-employer {
+  background: #f8fafc;
+  min-height: 100%;
+  padding: 16px;
+}
+
+.card-box {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.status-applied { background: #e0f2fe; color: #0369a1; }
+.status-under-review { background: #fef3c7; color: #b45309; }
+.status-shortlisted { background: #dcfce7; color: #15803d; }
+.status-selected { background: #d1fae5; color: #065f46; }
+.status-rejected { background: #fee2e2; color: #b91c1c; }
+
+/* Chatbot UI */
+.chat-window {
+  display: flex;
+  flex-direction: column;
+  height: 520px;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.chat-bubble {
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.bubble-bot {
+  background: #f1f5f9;
+  color: #1e293b;
+  align-self: flex-start;
+  border-bottom-left-radius: 2px;
+}
+
+.bubble-user {
+  background: var(--primary-color);
+  color: #ffffff;
+  align-self: flex-end;
+  border-bottom-right-radius: 2px;
+}
+
+.chat-input-bar {
+  display: flex;
+  padding: 10px;
+  background: #f8fafc;
+  border-top: 1px solid var(--border-color);
+}
+
+.chat-input {
+  flex: 1;
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 13px;
+  outline: none;
+}
+
+.btn-chat-send {
+  background: #8b5cf6;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 18px;
+  margin-left: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Modals */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.modal-content {
+  background: #fff;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 16px;
+  padding: 24px;
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Utilities */
+.btn-primary {
+  background: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: #64748b;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
