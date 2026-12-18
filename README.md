@@ -1,19 +1,3 @@
-# AI-Based Job Recommendation App
-
-> **Bachelor of Technology in Computer Science & Engineering (AIML)**  
-> **G.L. Bajaj Institute of Technology & Management, Greater Noida**  
-> *Affiliated to Dr. APJ Abdul Kalam Technical University (AKTU), Lucknow (2024–2025)*  
->
-> **Project Team:**  
-> - **Jia** (Admission No. CSAIMLLT2406)  
-> - **Aastha** (Roll No. 2301920310003)  
-> - **Aniket Kaushal** (Admission No. CSAIMLLT2407)  
->
-> **Project Supervisor:** **Dr. Kiran Malik**  
-> **Head of Department:** **Dr. Naresh Kumar**
-
----
-
 ## 🚀 Live Deployment & Running Status
 
 The application is **fully deployed and running live**:
